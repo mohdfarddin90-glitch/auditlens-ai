@@ -1,0 +1,11 @@
+Expense_ID,Date,Vendor,Category,Description,Amount_INR,Payment_Mode,Submitted_By
+EXP-101,2026-11-16,Printo Document Services,Event Printing,Standees banners and delegate badges,12500,Corporate Card,Ananya Sharma
+EXP-102,2026-11-17,Uber India,Local Travel,Airport pickup for keynote speaker,1280,UPI,Rohan Verma
+EXP-103,2026-11-18,Chai Point,Food & Beverages,Team evening tea and samosas for setup crew,1450,UPI,Rohan Verma
+EXP-104,2026-11-18,Swiggy Instamart,Office Supplies,HDMI adapters power strips and markers,3240,UPI,Priya Nair
+EXP-105,2026-11-19,Haldirams Nagpur,Food & Beverages,Volunteer lunch boxes (40 packs),8800,Corporate Card,Ananya Sharma
+EXP-106,2026-11-19,IndiGo Airlines,Travel,Round-trip economy flight BLR to BOM for ops lead,11400,Corporate Card,Siddharth Rao
+EXP-107,2026-11-18,Chai Point,Food & Beverages,Team evening tea and samosas for setup crew,1450,UPI,Rohan Verma
+EXP-108,2026-11-20,Taj Lands End Private Lounge,Hospitality,Unapproved VIP lounge buyout and luxury suite charter,185000,Corporate Card,Vikram Mehta
+EXP-109,2026-11-20,Airtel Business,Internet & Telecom,Temporary 5G hotspot backup for demo booths,2499,NetBanking,Priya Nair
+EXP-110,2026-11-21,Rapido Corporate,Local Travel,Courier and last-mile delivery of sponsor kits,640,UPI,Siddharth Rao
